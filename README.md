@@ -29,6 +29,8 @@ regression lines
 
 **Assignment 3:** Text classification with kNN and Naive Bayes, frequency-based and chi-squared feature selection
 
+**Note:** For lab 7, the files for running the program were too big (the data and the models), so I only uploaded the file where I completed the assignment. Users may not be able to run my program for lab 7 due to the missing files. For the other labs and the assignments, make sure you download the whole folder if you want to try running the Jupyter Notebook files.
+
 For any questions regarding the file instructions, or any clarifications needed in this README.md file
 
 contact: payut.surapinchai2005@gmail.com
